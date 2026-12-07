@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100b12">
+<title>Asiri Sir</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Sinhala:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#100b12;--wine:#321522;--wine2:#4b1e31;--gold:#d8b56c;--pale:#f4e5c5;--muted:#c3ad91;--white:#fff9ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:"Noto Serif Sinhala",serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 50% 12%,#69314855,transparent 48%),radial-gradient(ellipse at 10% 80%,#a87b3420,transparent 35%),linear-gradient(120deg,#100b12,#1b1018 55%,#0c090e)}
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#f1d99d;opacity:0;animation:twinkle var(--t) ease-in-out infinite;animation-delay:var(--d)}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:.75;transform:scale(1.5)}}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,#a77b3d,#f4dfa7);z-index:20}
+nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:25px clamp(20px,6vw,84px);color:#d9c49d;font:12px "Playfair Display",serif;letter-spacing:2px}
+nav .seal{display:flex;align-items:center;gap:10px}
+nav .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px var(--gold)}
+nav a{color:#d9c49d;text-decoration:none}
+.hero{min-height:100svh;position:relative;z-index:1;display:grid;place-items:center;text-align:center;padding:120px 22px 90px;isolation:isolate}
+.hero:after{content:"";position:absolute;z-index:-1;inset:8% 8% 5%;border:1px solid #d2b47722;mask:linear-gradient(#000,transparent 90%);pointer-events:none}
+.hero-content{max-width:900px;animation:heroIn 1.5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes heroIn{from{opacity:0;transform:translateY(28px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+.overline{color:var(--gold);font-size:12px;letter-spacing:4px;margin-bottom:28px}
+.hero h1{font-size:clamp(35px,7vw,76px);line-height:1.55;font-weight:500;color:#f8e9c9;margin:0;text-shadow:0 8px 40px #0008}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero-rule{display:flex;align-items:center;justify-content:center;gap:14px;margin:30px auto}
+.hero-rule:before,.hero-rule:after{content:"";width:65px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.hero-rule:after{transform:rotate(180deg)}
+.hero-rule span{color:var(--gold);font-size:17px}
+.hero-sub{font-size:clamp(15px,2vw,19px);color:#d8c9b0;line-height:2;margin:0 auto 38px}
+.scroll{display:inline-flex;align-items:center;gap:12px;color:#c5ae88;text-decoration:none;font-size:12px;letter-spacing:2px}
+.scroll i{display:block;width:35px;height:1px;background:var(--gold)}
+.scroll:hover{color:#fff}
+.section{position:relative;z-index:1;padding:100px 22px}
+.container{max-width:930px;margin:auto}
+.section-tag{text-align:center;color:var(--gold);font:12px "Playfair Display",serif;letter-spacing:4px;text-transform:uppercase;margin-bottom:17px}
+.section-title{text-align:center;font-size:clamp(25px,4vw,42px);font-weight:500;line-height:1.55;color:#f2dfba;margin:0}
+.intro{text-align:center;max-width:650px;margin:18px auto 0;color:#bfae99;font-size:14px;line-height:2}
+.teacher-card{position:relative;margin:54px auto 0;max-width:780px;padding:1px;background:linear-gradient(135deg,#f0d99b88,#7e4c3d55,#d7b66d88);box-shadow:0 35px 100px #0008}
+.teacher-inner{padding:clamp(30px,6vw,65px);background:linear-gradient(145deg,#28141e,#1a1119 65%,#24151d);text-align:center;position:relative;overflow:hidden}
+.teacher-inner:before{content:"";position:absolute;inset:13px;border:1px solid #d4b77928;pointer-events:none}
+.laurel{font-size:30px;color:var(--gold);letter-spacing:9px;margin-bottom:18px}
+.teacher-label{font-size:12px;color:#c7a96d;letter-spacing:3px;margin-bottom:14px}
+.teacher-name{font-size:clamp(29px,5vw,48px);color:#f3dfb4;font-weight:600;margin:0;line-height:1.5}
+.subjects{color:#bda98d;font-size:13px;letter-spacing:1px;margin-top:16px}
+.quote-mark{font:100px/0.8 "Playfair Display",serif;color:#c9a45c33;margin:45px 0 15px}
+.letter{max-width:760px;margin:0 auto;color:#eee3d0;font-size:clamp(15px,2vw,18px);line-height:2.25;text-align:justify;text-align-last:center}
+.letter p{margin:0 0 26px}
+.letter p:last-child{margin-bottom:0;color:#f0d9a5}
+.divider{display:flex;align-items:center;justify-content:center;gap:13px;margin:45px 0;color:var(--gold)}
+.divider:before,.divider:after{content:"";height:1px;width:90px;background:linear-gradient(90deg,transparent,#987744)}
+.divider:after{transform:rotate(180deg)}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:50px}
+.value{border-top:1px solid #c7a76a66;border-bottom:1px solid #c7a76a33;padding:24px 14px;text-align:center;background:linear-gradient(180deg,#ffffff08,transparent)}
+.value b{display:block;color:#e6cb91;font-size:17px;font-weight:500;margin-bottom:8px}
+.value span{color:#bcae9a;font-size:12px;line-height:1.8}
+.closing{min-height:75vh;display:grid;place-items:center;text-align:center;padding:100px 22px;position:relative;z-index:1;background:radial-gradient(ellipse at center,#4a203244,transparent 65%)}
+.closing-inner{max-width:760px}
+.closing .small{font:12px "Playfair Display",serif;letter-spacing:4px;color:var(--gold)}
+.closing h2{font-size:clamp(29px,5.6vw,58px);font-weight:500;line-height:1.6;color:#f3e2c0;margin:24px 0}
+.closing h2 span{color:var(--gold)}
+.closing p{font-size:16px;color:#c9b99e;line-height:2}
+.signature{margin-top:58px;display:inline-block;border-top:1px solid #c8a76777;padding:20px 45px 0}
+.signature .from{font-size:13px;color:#bfae91}
+.signature .name{font-size:clamp(23px,4vw,34px);color:#f1d79d;margin-top:7px}
+.signature .en{font:italic 14px "Playfair Display",serif;color:#b99b62;margin-top:8px}
+footer{position:relative;z-index:1;text-align:center;padding:25px;color:#786b5d;font:11px "Playfair Display",serif;letter-spacing:2px;border-top:1px solid #ffffff0b}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:650px){nav{padding:19px 20px}.section{padding:76px 19px}.values{grid-template-columns:1fr;gap:10px}.value{padding:19px}.letter{text-align:left;text-align-last:left}.teacher-inner{padding:42px 24px}.hero:after{inset:6% 4%}.closing{min-height:65vh}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media print{body{background:#100b12!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.progress,#stars,nav,.scroll{display:none}.hero{min-height:80vh}.section,.closing{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div><div id="stars" aria-hidden="true"></div>
+<nav><div class="seal"><span class="dot"></span><span>A TRIBUTE OF GRATITUDE</span></div><a href="#message">THE MESSAGE</a></nav>
+
+<header class="hero">
+ <div class="hero-content">
+  <div class="overline">හදවතින්ම කරන ස්තුතියක්</div>
+  <h1>සර්,<br><em>ඔබට ගොඩක් ස්තුතියි!</em></h1>
+  <div class="hero-rule"><span>✧</span></div>
+  <p class="hero-sub">අපිට විෂයයන් කියලා දුන්නට විතරක් නෙවෙයි,<br>හැමදාම මතක තියෙන දේවල් කියලා දුන්නටත්...</p>
+  <a class="scroll" href="#message"><i></i> READ THE TRIBUTE <i></i></a>
+ </div>
+</header>
+
+<section class="section" id="message">
+ <div class="container">
+  <div class="reveal">
+   <div class="section-tag">WITH RESPECT & GRATITUDE</div>
+   <p class="intro">සමහර ගුරුවරුන්ගෙන් අපි ඉගෙන ගන්නේ පොත්වල තියෙන පාඩම් විතරක් නෙවෙයි. ඒ අය කියලා දෙන දේවල් ජීවිත කාලෙටම අපිත් එක්ක තියෙනවා. සර්ත් අපිට ඒ වගේ ගුරුවරයෙක්.</p>
+  </div>
+
+  <div class="teacher-card reveal">
+   <div class="teacher-inner">
+    <div class="laurel">✦ ✧ ✦</div>
+    <div class="teacher-label">අපේ ආදරණීය සර්</div>
+    <h2 class="teacher-name">ආසිරි රාජපක්ෂ සර්</h2>
+    <div class="subjects">සිංහල&nbsp;&nbsp; · &nbsp;&nbsp;බුද්ධ ධර්මය&nbsp;&nbsp; · &nbsp;&nbsp;ඉතිහාසය</div>
+   </div>
+  </div>
+
+  <div class="divider reveal">✧</div>
+  <article class="letter reveal">
+   <p>සර්, සිංහල, බුද්ධ ධර්මයයි ඉතිහාසයයි කියන විෂයන් තුනම සර්ගෙන් ඉගෙන ගන්න ලැබුණු එක ගැන මට ඇත්තටම සතුටුයි. සර් උගන්වන විදිහ නිසා මේ විෂයන් තුන ඉගෙන ගන්නත් ආසාවක් ඇති වුණා. සිංහල පාඩම්වල තියෙන රසවත් දේවල්, බුද්ධ ධර්මයෙන් ජීවිතයට ගන්න පුළුවන් දේවල්, ඉතිහාසයේ කතා මේ හැමදේම සර් කියලා දුන්නේ අපිට ලේසියෙන් තේරුම් ගන්නත් මතක තියාගන්නත් පුළුවන් විදිහට. </p>
+   <p>මට සර් ගැන විශේෂයෙන්ම දැනුණ දෙයක් තමයි, සර් උගන්වන්නේ නිකන් වැඩක් විදිහට නෙවෙයි කියන එක. අපේ ඉගෙනීම ගැනත්, අපේ අනාගතය ගැනත් හිතලා තමයි සර් මහන්සි වෙන්නේ. මුදල් ගැන විතරක් හිතන්නේ නැතුව, හැමෝටම එක වගේ ආදරෙන් සහ උනන්දුවෙන් උගන්වන එක මට ගොඩක් වටිනවා. ඒ වගේ ගුණයක් තියෙන ගුරුවරයෙක් හමුවුණු එක අපේ වාසනාවක් කියලා මට හිතෙනවා.</p>
+   <p>සර්ගෙන් අපි ඉගෙන ගත්තේ විභාගයට ලියන පාඩම් විතරක් නෙවෙයි. ජීවිතේටත් වැදගත් වෙන ගොඩක් දේවල් ඉගෙන ගත්තා. O/L විභාගයට මුහුණ දෙන්න තියෙන මේ වෙලාවේ, සර් කියලා දුන්න දේවල් මට ලොකු ශක්තියක් වේවි.</p>
+   <p>ඉතින් සර්, අපි වෙනුවෙන් මේ තරම් මහන්සි වෙලා උගන්වනවට ගොඩක් ස්තුතියි. සර්ගේ ඒ මහන්සියත්, අපිට දෙන ආදරයත් මට කවදාවත් අමතක වෙන්නේ නැහැ. බුදු සරණයි සර්!</p>
+  </article>
+
+  </div>
+ </div>
+</section>
+
+<section class="closing">
+ <div class="closing-inner reveal">
+  <div class="small">ගොඩක් ගුරුවරු අතරේ හිටපු හොඳම ගුරුවරයෙක්</div>
+  <h2>සර් කියලා දුන්න දේවල්<br><span> හැමදාම මතක තියේවි.</span></h2>
+  <p>අපි වෙනුවෙන් කරපු හැමදේකටම ගොඩක් ස්තුතියි සර්.<br>බුදු සරණයි!</p>
+  <div class="signature">
+   <div class="from"> මීට </div>
+   <div class="name">සදෙව් නෙත්සර</div>
+   <div class="en">A thank you from the heart</div>
+  </div>
+ </div>
+</section>
+<footer>සදෙව් නෙත්සර 2026 OL BATCH </footer>
+<script>
+const starBox=document.getElementById('stars');
+for(let i=0;i<75;i++){const s=document.createElement('i');s.className='star';s.style.left=(Math.random()*100)+'%';s.style.top=(Math.random()*100)+'%';s.style.setProperty('--t',(3+Math.random()*5)+'s');s.style.setProperty('--d',(-Math.random()*8)+'s');starBox.appendChild(s)}
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+</script>
+</body>
+</html>
